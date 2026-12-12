@@ -1,9 +1,9 @@
 {
   "online": true,
   "status_code": 200,
-  "response_time_ms": 93,
+  "response_time_ms": 288,
   "error": null,
   "stats": null,
-  "last_checked": "2026-12-12T01:03:14.846666+00:00",
-  "last_online": "2026-12-12T01:03:14.846681+00:00"
+  "last_checked": "2026-12-12T23:37:14.624810+00:00",
+  "last_online": "2026-12-12T23:37:14.624826+00:00"
 }
