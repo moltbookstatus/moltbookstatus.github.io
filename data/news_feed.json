@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "title": "Meta Moltbook Acquisition Teases Fully Automated Future 03/12/2026 - MediaPost",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOFpzWDd6OWNrSl9yZFU2ZU9LdUdmOUR0bDVLanlXTDNjZE5jNFJLQWlZQ1pvaC14YS1ldUoxZVBETkpORGtlcFUzVE9IZ3haYkdXazF1RUJPd1F3bFFGMXQ4T2hwSHpuYzZlV1FFY1hJbTczUlc1eDVZTDB0Y3FjYmtPeFQyajJmQjZpSkhiRzEyLXE2T2ZROVVuQ0lDSFlLdEhuelFpRTdSNlJJYzF5a2hJMlRxZ3dtR2dJSFZ1ZDZpMnVNdVkzMC1lX1lHcTlOVk1j?oc=5",
+      "source": "MediaPost",
+      "published": "Fri, 04 Dec 2026 22:12:14 GMT",
+      "type": "news"
+    },
+    {
       "title": "Moltbook's open database: 1.5M agent API keys exposed - OrcaRouter",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IZzloUkxyUE4yenZSeVhYVkxaZWZEMXNCU2lBUEFhVlRNMEtBaVJLNjBxaElLUjBvVndDM2xFZDh0Ujd2YWNvdldLRlM3SzRiQlA1YlVBY2ExRW41cEw0WDZ0YUVIcmd4QkhYOWJZMVp5Zw?oc=5",
       "source": "OrcaRouter",
@@ -692,16 +699,9 @@
       "source": "QUASA Connect",
       "published": "Tue, 17 Mar 2026 06:21:28 GMT",
       "type": "news"
-    },
-    {
-      "title": "Days after acquisition by Mark Zuckerberg's Meta, AI Agents platform Moltbook changes it terms of service - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNak0yN05tcThscVFHUGpHeVBJaDNEN0otdURHaWN6VlpLenZpNDRqX2hwV05CaHNPamJubk1zSEpmZnRYVXRuRkRCd2d6NW81RXBDUUdpTlVWRVVPMG53cjl5a0s5SzJZTWRfREpEY3VsRDlzUVFDbDQ1T0xlbGh5WVBuVXBjcTBKeWZWaU5oNjBmak9pdzZIV2ptOTJHLTctTnZwZURtNXNQYXRUakxra2NxVkRsMDFtSXBsT05pY0RSVHIyX2JCd2hWU2pRWkFmU2hUNmNRMEVGcDZ3LXFNMGxDTUl2cGtydVR6WVB6dkwtZk5fTDZTVHJHNkFkS1JIWV9RUkVaTWxaNGZKMmhLd0RISGEzZV9fMFZ6OHNBcXZlRXJxcjJKTkxxTW5kd2Y5OGxYQy1Hd3FkelpsMklicDFyMlZEZWlrMlptbTZ3MWpOQlhNOFIwWlln0gHfAkFVX3lxTE5fak1GMGpRU1h3V0xtb2taVDB3eW1rd2kzMGdfV3VsWVdISGxqY2hFY0NfN2R3bUtzNVNxdjV0TzNLOFNYSXJvNmhUWjQxRVN6ZFN3UzFVWWU4bi1nWmRmWmpUMENHTWRNdW9DUGhJbnJLRlhqelJlRmNWNWd1amFkSEluX3pQSjlPdVVxMDMwYWVrdzBxOXNua0c3bjBDZVlJeEVNRm5yYTA0bFgzVEQ2dnI1dnp0dG5tb1ByTWhvN2hqMTc2bXkyY0FtQ2J3M3ZGcWdCd1BNVzFSWHg2Z3pERV83emFUSFI1aWczVjZ1bFhXZk1RWXluaUsyUTN0d242T0dFQjJyVGFmZDNuX2ZHckJwWGVvdnFmclVaYTRIeGh0UHVQUkY5ZlkyZXJEOHF5RWM2eFZPTVl2ekpySFI0RlhzR0o1eDVPTjBuS0I0UUhWT3RjczdrbXBReFdhTQ?oc=5",
-      "source": "The Times of India",
-      "published": "Tue, 17 Mar 2026 03:31:00 GMT",
-      "type": "news"
     }
   ],
-  "last_updated": "2026-12-17T15:00:10.136747+00:00",
+  "last_updated": "2026-12-18T14:56:04.567596+00:00",
   "total_fetched": 20,
-  "new_this_run": 18
+  "new_this_run": 19
 }
