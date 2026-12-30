@@ -239,6 +239,13 @@
       "type": "news"
     },
     {
+      "title": "The Empty Office: What Happens When AI Runs the Company - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY0ZnQU5MV0I1cW1tT0xkcGFoSjY0UDdyT0p0VkJ6OGt6MUtXVzdVbnlibzlWUFFxcURXdnpJbFpjZmwxeTlBSFkyU1gwNG5mcnJJbTMxdmxxTVNDaS1mQWRqdWd4RDFkNE1yT0pyS3NXbzdxZHo3NGt0OEo2amh1cFRYYlVMaDQ?oc=5",
+      "source": "Newsweek",
+      "published": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "type": "news"
+    },
+    {
       "title": "AI Agents \u2018Get Honest\u2019 About Their Own Work - Forbes",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZGpKb3Rvbks4ZFFHbmlzOVlnalF4MHhVSWJZS1h2NEFUVVVFb0xUbV9HMVpRMzdvWWRQakpLTnl4dmJ2RFRZMGRiZkxTd3RpaElCNFlFam5zdGVuMGRSQkl6MjZ3cXQ3NmxCWGZ2WVR6d0dkRHNkczRvUjRjOU4xZzhySkR2aDU3V3VPOTFuYW9jNWpTelhNXw?oc=5",
       "source": "Forbes",
@@ -292,6 +299,13 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYmR1MkwybWlSak1iSmRpQ1k1OWtRN05xTUpOQzdMMjVrdDREZWc1RFVnaUJpUWVNOXp6TXctcVNFV3Z3Xy14dGd3cWRRLURxbkU0N2x6dHJldGl2ZkVEODVCa3hVTGlsMDJqR1ZtZVdsRGJtYXJiUHFBQnR4SGdCdzlGUm80SlB6MGt1b3hwd0M1V2NxWkNTVnZoZlZVVG1zNEhSQmJ3VW1zQURQSjBiMVUwQkd5NTVwOUh1R28xd3dISUIweEdfTklB?oc=5",
       "source": "Carnegie Endowment for International Peace",
       "published": "Mon, 06 Jul 2026 10:14:23 GMT",
+      "type": "news"
+    },
+    {
+      "title": "When AI Agents Attack: Autonomous Cyber Operations and Europe's Governance Gap - Carnegie Endowment for International Peace",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYmlkdUhRTDJfODdJVDVNV1BQSGt5RjR3bUhuTWlzaU9rd3VBSnpNWkxFQTcweDR2TDZ2d3RETHFIR3lQekRYa0h4OVN2YlJDNGdjcXFhTUJvVVJOeXJrY3hXaFdVMHJONC1rWFJWZGF1RUZEM0piN2JwSzNQVkJTNDVubi1idTFMSUQtR2xUMUpxcHkwMmxRblZVZUk1UWRnb0RPYjYybXpaRHRxRnlmNkZtTGlZRWo4VzAxajg4RXIxd3ZTNFo3UGhWRHpWeUhZem02dQ?oc=5",
+      "source": "Carnegie Endowment for International Peace",
+      "published": "Mon, 06 Jul 2026 07:00:00 GMT",
       "type": "news"
     },
     {
@@ -685,23 +699,9 @@
       "source": "Spiceworks",
       "published": "Wed, 18 Mar 2026 17:57:26 GMT",
       "type": "news"
-    },
-    {
-      "title": "AI has its own social network and jobs humans badly need | Opinion - The Courier-Journal",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOakFYOUhqNzROTkRNSU1fNXMtWXdfRGQ5SGRYbDE4N3JUSDB6WV9DdVQ2alRDQlNzelo0NFItVm12UXg2WWNNT05ZU0p6Y0Z0b0hDYzRGT1NMTnNzbXhkSXAwNndXWGM4b3podmFVaHB4UjZUcl83c1h5U0xRVHFzbUNkQThrRVRHcndZY2Fqb2IyQWFZbU5QdURCSF9WM1Jha1NHaVBaSTQycUZVTFh2VGlLNDd4cl9NMVAzSEhMZEFQR1ByUjNCVzN0LXM4dk81ZXh2c2xjZlRrQTRJNnNuNUdxZWl4elJSeThuRnpkRW9jc1ZrV0dhai00N2VYbTA?oc=5",
-      "source": "The Courier-Journal",
-      "published": "Wed, 18 Mar 2026 09:02:39 GMT",
-      "type": "news"
-    },
-    {
-      "title": "The Moltbook acquisition makes a lot more sense when you read one of Meta's patent filings",
-      "link": "https://www.reddit.com/r/artificial/comments/1rwyk17/the_moltbook_acquisition_makes_a_lot_more_sense/",
-      "source": "Reddit",
-      "published": "2026-03-18T08:53:14+00:00",
-      "type": "reddit"
     }
   ],
-  "last_updated": "2026-12-29T16:27:49.678906+00:00",
+  "last_updated": "2026-12-30T15:58:44.207070+00:00",
   "total_fetched": 20,
-  "new_this_run": 18
+  "new_this_run": 10
 }
